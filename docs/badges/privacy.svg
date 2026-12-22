@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="173" height="26" viewBox="0 0 173 26" role="img" aria-label="Processing On device">
+  <title>Processing On device</title>
+  <rect x=".5" y=".5" width="172" height="25" rx="5" fill="#122130" stroke="#30455b"/>
+  <path fill="#80e6dc" d="M96 0H168q5 0 5 5v16q0 5-5 5H96Z"/>
+  <path transform="translate(7 5)" d="M8 1l6 2v4q0 5-6 8-6-3-6-8V3zM5 8l2 2 4-4" fill="none" stroke="#80e6dc" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12">
+    <text x="28" y="17" fill="#f3f8ff">Processing</text>
+    <text x="134.5" y="17" text-anchor="middle" fill="#061523" font-weight="bold">On device</text>
+  </g>
+</svg>

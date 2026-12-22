@@ -1,0 +1,63 @@
+.logo {
+  --logo-ice:#e0fcff;
+  --logo-sky:#5be6ff;
+  --logo-blue:#1aabff;
+  --logo-deep:#3061fd;
+  display:flex;
+  align-items:center;
+  align-self:center;
+  width:min(11.9rem, 94%);
+  color:var(--ink);
+  border-radius:6px;
+}
+[data-theme=light] .logo {
+  --logo-ice:#26b9ee;
+  --logo-sky:#039de5;
+  --logo-blue:#0070d4;
+  --logo-deep:#253ab8;
+}
+.logo svg { width:100%; height:auto; overflow:visible; }
+.logo-symbol {
+  filter:drop-shadow(0 1px 5px var(--halo));
+  transition:filter .25s;
+}
+.logo-outline, .logo-glint { opacity:0; }
+.logo:is(:hover,:focus-visible) .logo-symbol { filter:drop-shadow(0 0 5px var(--halo)) drop-shadow(0 0 3px var(--logo-blue)); }
+.logo-type { transition:fill .25s; }
+.logo:is(:hover,:focus-visible) .logo-type { fill:var(--logo-ice); }
+
+@media (prefers-reduced-motion:no-preference) {
+  .logo-outline {
+    stroke-dasharray:1;
+    animation:logo-trace 1.1s ease-in-out both;
+  }
+  .logo-layers { animation:logo-print .73s .18s cubic-bezier(.32,.08,.2,1) both; }
+  .logo-rim { animation:logo-settle .52s .59s cubic-bezier(.22,1.3,.48,1) both; }
+  .logo-core { animation:logo-settle .47s .78s ease-out both; }
+  .logo-type { animation:logo-arrive .7s .19s cubic-bezier(.2,.8,.25,1) both; }
+  .logo-glint { animation:logo-reflection 8s 1.2s ease-in-out infinite; }
+}
+@keyframes logo-trace {
+  0% { opacity:0; stroke-dashoffset:1; }
+  13% { opacity:.9; }
+  72% { opacity:.85; stroke-dashoffset:0; }
+  100% { opacity:0; stroke-dashoffset:0; }
+}
+@keyframes logo-print {
+  from { clip-path:inset(100% 0 0); }
+  to { clip-path:inset(0 0 0); }
+}
+@keyframes logo-settle {
+  from { opacity:0; transform:translateY(-13px); }
+  to { opacity:1; transform:translateY(0); }
+}
+@keyframes logo-arrive {
+  from { opacity:0; transform:translateX(-9px); }
+  to { opacity:1; transform:translateX(0); }
+}
+@keyframes logo-reflection {
+  0% { opacity:0; transform:translateX(0); }
+  4% { opacity:.88; }
+  9% { opacity:.22; }
+  16%,100% { opacity:0; transform:translateX(368px); }
+}

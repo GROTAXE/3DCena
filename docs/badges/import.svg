@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="26" viewBox="0 0 148 26" role="img" aria-label="Import STL · 3MF">
+  <title>Import STL · 3MF</title>
+  <rect x=".5" y=".5" width="147" height="25" rx="5" fill="#122130" stroke="#30455b"/>
+  <path fill="#60c7ff" d="M71 0H143q5 0 5 5v16q0 5-5 5H71Z"/>
+  <path transform="translate(7 5)" d="M8 1v9m-4-4 4 4 4-4M2 10v4h12v-4" fill="none" stroke="#60c7ff" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12">
+    <text x="28" y="17" fill="#f3f8ff">Import</text>
+    <text x="109.5" y="17" text-anchor="middle" fill="#061523" font-weight="bold">STL · 3MF</text>
+  </g>
+</svg>

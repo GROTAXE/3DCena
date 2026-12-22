@@ -1,0 +1,10 @@
+{
+  "name": "3DCena — 3D Print Cost Calculator",
+  "short_name": "3DCena",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090f15",
+  "theme_color": "#090f15",
+  "icons": [{ "src": "./cube.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

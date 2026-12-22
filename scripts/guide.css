@@ -1,0 +1,64 @@
+@font-face{font-family:Inter;src:url(latin.woff2);font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--bg:#090f15;--line:#253544;--muted:#a0b6c8;--blue:#55cbff;--bright:#f4f9fc;--panel:#101c26}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#ccdae5;font:16px/1.68 Inter,system-ui,sans-serif}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover,summary:hover{color:white}
+:focus-visible{outline:2px solid #78dfff;outline-offset:3px}
+header{background:#0b141df7;position:sticky;top:0;z-index:2;border-bottom:1px solid var(--line)}
+.bar,.layout{max-width:1260px;padding:0 36px;margin:auto;display:flex;align-items:center}
+.bar{height:74px;gap:26px;font-size:14px;font-weight:600}
+.bar a,.rail a,nav a,footer a{text-decoration:none}
+.brand{font-size:25px;letter-spacing:-.05em;color:white;font-weight:820;font-style:italic;display:flex;gap:10px;align-items:center}
+.brand img{width:35px}
+.version,.label,nav span{font:13px ui-monospace,monospace;color:var(--muted)}
+.version{margin-right:auto}
+.app{background:#1eacff;color:#031420;border-radius:8px;padding:9px 16px}
+.app:hover{background:#79dafa;color:#061722}
+.layout{align-items:flex-start;gap:clamp(34px,6vw,88px)}
+aside{position:sticky;top:75px;width:255px;flex-shrink:0;max-height:calc(100vh - 75px);overflow:auto}
+.rail{padding:42px 0}
+.label{text-transform:uppercase;letter-spacing:.11em;font-size:12px;margin:0 0 15px 11px}
+nav a,.toc a{display:flex;align-items:baseline;gap:13px;padding:9px 11px;font-size:14px;line-height:1.55;border-radius:7px;color:#d4e4ee}
+nav a[aria-current],nav a:hover,.toc a:hover{color:var(--blue);background:#102638}
+nav a[aria-current] span{color:var(--blue)}
+nav{border-bottom:1px solid var(--line);padding-bottom:21px;margin-bottom:26px}
+.toc a{padding:6px 11px;color:var(--muted);font-size:13px}
+main{width:100%;min-width:0;padding:40px 0 50px;max-width:830px}
+details{display:none}
+h1,h2,strong,th{color:var(--bright)}
+h1,h2{line-height:1.18;letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(32px,4vw,48px);margin:0 0 20px}
+h2{font-size:clamp(22px,2.4vw,29px);margin:1.75em 0 .65em;scroll-margin-top:100px}
+article>p:first-child{margin:0 0 28px}
+article>h1+p{font-size:1.12em}
+article img{display:block;width:100%;border:1px solid var(--line);border-radius:12px}
+.photo{display:block}
+li{margin:10px 0;padding-left:.3em}
+li::marker{font-weight:bold;color:var(--blue)}
+ul,ol{padding-left:1.45em}
+.scroll{overflow:auto;border:1px solid var(--line);border-radius:10px;margin:22px 0}
+table{width:100%;border-collapse:collapse;font-size:.94em;line-height:1.55;font-variant-numeric:tabular-nums}
+th,td{padding:12px 16px;text-align:left;vertical-align:top}
+th{background:#142331;font-size:.92em}
+td{border-top:1px solid var(--line)}
+td[align=right],th[align=right]{text-align:right}
+tr:nth-child(even){background:#0c161f}
+blockquote{border-left:3px solid var(--blue);margin:22px 0;background:var(--panel);padding:2px 22px}
+code{font: .92em ui-monospace,monospace;background:var(--panel);color:#beebff;padding:3px 4px;overflow-wrap:anywhere}
+footer,.credits{border-top:1px solid var(--line);padding-top:22px;margin-top:40px;font-size:14px}
+footer{display:flex;gap:20px;font-weight:600}
+footer a:last-child{text-align:right;margin-left:auto}
+.credits,.credits a{color:var(--muted);font-size:13px}
+@media(max-width:900px){
+  aside{display:none}details{display:block;margin-bottom:24px}summary{cursor:pointer;color:var(--blue);font-weight:600}
+  nav{margin-top:12px}.layout,.bar{padding:0 20px}main{margin:auto;padding-top:22px}
+}
+@media(max-width:600px){
+  .version,.git{display:none}.brand{margin-right:auto;font-size:20px;gap:5px}.brand img{width:25px}
+  .bar{height:60px;font-size:12px;gap:12px}.app{padding:7px 9px}
+  .bar,.layout{padding:0 14px}body{font-size:15px}th,td{padding:9px 10px}
+  table{font-size:13px}article img{border-radius:6px}
+}
+@media(max-width:359px){.brand img{display:none}.bar{gap:7px}}
+@media print{header,aside,details,footer,.credits{display:none}body{background:white;color:black}*{color:black!important}main{padding:0}table,img{break-inside:avoid}}
